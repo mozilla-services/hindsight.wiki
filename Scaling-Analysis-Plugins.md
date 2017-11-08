@@ -1,5 +1,3 @@
-# Scaling Analysis Plugins
-
 ## Monolithic
 
 ### Pros
