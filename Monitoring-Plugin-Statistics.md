@@ -1,4 +1,3 @@
-# Monitoring Plugin Statistics
 See: https://github.com/washort/hindsight/commit/b1187d27187a2125bcf9c541945d68a8e49b3695
 
 ## Ingestion of the plugins.tsv file
