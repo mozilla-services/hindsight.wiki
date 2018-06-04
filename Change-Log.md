@@ -11,6 +11,21 @@ accessible.
 * :warning: == breaking change
 * :no_entry_sign: == deprecated
 
+# 2018-06-04 Sprint Release
+
+## luasandbox-streaming-algorithms - 0.0.4
+* heka_message_monitor JSON schema output and UI
+
+## luasandbox-elasticsearch - 1.0.7
+* don't drop messages when all status returns are 403
+
+## luasandbox-systemd - 0.0.1
+* :new: journald input
+
+## luasandbox-parquet - 0.0.11
+* Allow top level metadata
+
+
 # 2018-05-29 Sprint Release
 
 ## luasandbox-socket - 3.0.8
