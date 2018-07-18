@@ -11,6 +11,36 @@ accessible.
 * :warning: == breaking change
 * :no_entry_sign: == deprecated
 
+# 2018-07-13 Sprint Release 
+
+## luasandbox-streaming-algorithms - 0.0.6
+* :new: [matrix](https://trink.github.io/streaming_algorithms/lua_matrix.html) module (2d matrix support)
+
+# 2018-06-29 Sprint Release
+
+## luasandbox - 1.3.0
+* :new: lsb_heka_get_state API
+* add support for empty array serialization (no conversion to object)
+
+## hindsight - 0.15.0
+* cli return code now reflects the difference between an input plugin shutdown/termination
+
+## luasandbox-cjson - 2.2.0
+* add support for empty array encoding
+
+## luasandbox-lpeg - 1.0.14
+* refactored HTML and JSON escaping into this module
+
+# 2018-06-18 Sprint Release
+
+## luasandbox-rjson - 1.1.4
+* add schema violation reports
+
+## luasandbox-lpeg - 1.0.13
+* :new: URI parsing module
+
+## :new: [luasandbox-libinjection](https://mozilla-services.github.io/lua_sandbox_extensions/libinjection/) - 0.0.1
+
 # 2018-06-04 Sprint Release
 
 ## luasandbox-streaming-algorithms - 0.0.4
