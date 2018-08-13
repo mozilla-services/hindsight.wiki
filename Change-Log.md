@@ -11,6 +11,31 @@ accessible.
 * :warning: == breaking change
 * :no_entry_sign: == deprecated
 
+# 2018-08-13 Sprint Release
+
+## lua_sandbox 1.3.1
+* Security fixes
+    * possible integer overflow in Heka protbuf parser
+    * deference of a NULL pointer in the message matcher
+* Message matcher support for NIL in optional header field comparison
+    * :warning:  expressions like `Type == ''` will now be false when type is not set.  Use `Type == NIL` instead.
+
+## luasandbox-lpeg - 1.0.15
+* :new: escape_url function has been added
+* :new: phabricator access log parser
+
+## luasandbox-gcp 0.0.3
+* Attribute support has been added to pub/sub
+    * :warning: the default encoder/decoder changed to payload/nil respectively
+
+## luasandbox-gcp 0.0.4
+* Role based authentication has been added for cross IAM support
+
+# 2018-07-30 Sprint Release 
+
+## luasandbox-gcp 0.0.2
+* Reduce the required permission to read an existing topic
+
 # 2018-07-13 Sprint Release 
 
 ## luasandbox-streaming-algorithms - 0.0.6
