@@ -11,6 +11,21 @@ accessible.
 * :warning: == breaking change
 * :no_entry_sign: == deprecated
 
+# 2018-08-29 Sprint Release
+
+## hindsight - 0.15.1
+* improve the input plugin tear down (no more orphaning)
+* delete the data preservation file when restoration fails and start the plugin clean
+* capture plugin creation errors and expose them to the UI (should reduce/eliminate the 'unknown' state)
+
+## :new: [luasandbox-xxhash](https://mozilla-services.github.io/lua_sandbox_extensions/xxhash/) - 0.0.1
+
+## luasandbox-aws - 0.0.5
+* add proper Kinesis output support :warning: the former test output plugin `kinesis_single.lua` has been removed
+
+## luasandbox-syslog- 0.0.12
+* :new: facility grammar exposed
+
 # 2018-08-13 Sprint Release
 
 ## lua_sandbox 1.3.1
