@@ -20,6 +20,8 @@ accessible.
 
 ## :new: [luasandbox-xxhash](https://mozilla-services.github.io/lua_sandbox_extensions/xxhash/) - 0.0.1
 
+## :new: [luasandbox-papertrial](https://mozilla-services.github.io/lua_sandbox_extensions/papertrail/) - 0.1.0
+
 ## luasandbox-aws - 0.0.5
 * add proper Kinesis output support :warning: the former test output plugin `kinesis_single.lua` has been removed
 
