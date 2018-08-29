@@ -25,6 +25,9 @@ accessible.
 ## luasandbox-aws - 0.0.5
 * add proper Kinesis output support :warning: the former test output plugin `kinesis_single.lua` has been removed
 
+## luasandbox-heka- 1.0.22
+* :new: framed_protobuf decoder for packed Kinesis messages
+
 ## luasandbox-syslog- 0.0.12
 * :new: facility grammar exposed
 
