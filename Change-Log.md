@@ -48,7 +48,7 @@ accessible.
 * Attribute support has been added to pub/sub
     * :warning: the default encoder/decoder changed to payload/nil respectively
 
-## luasandbox-gcp 0.0.4
+## luasandbox-aws 0.0.4
 * Role based authentication has been added for cross IAM support
 
 # 2018-07-30 Sprint Release 
